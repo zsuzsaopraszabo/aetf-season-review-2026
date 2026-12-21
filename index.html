@@ -334,22 +334,6 @@ section,footer{break-before:page}#numbers,#vision{break-before:auto}
 h2,h3,h4,.sx,.dh{break-after:avoid}
 .social .hl{background:none!important;color:#ED1C24!important;-webkit-text-fill-color:#ED1C24}.n b{-webkit-text-fill-color:#fff;background:none!important;color:#fff!important}.cover{min-height:1000px}.scroll,.tl{overflow:visible!important}}
 
-/* numbers2 */
-.nums .nh{color:#fff;font-size:20px;margin:30px 0 10px}
-.ntab{overflow-x:auto;border-radius:14px;border:1px solid rgba(201,162,39,.45)}
-.ntab table{width:100%;min-width:860px;border-collapse:collapse;font-size:14px;color:#e8eef6}
-.ntab th{background:rgba(0,0,0,.35);color:#C9A227;text-align:left;padding:10px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
-.ntab td{padding:9px 10px;border-top:1px solid rgba(255,255,255,.12)}.ntab td:nth-child(n+3):nth-child(-n+10){font-variant-numeric:tabular-nums;font-weight:700}
-.ntab tr.tot td{background:rgba(237,28,36,.18);font-weight:600}.ntab tr.tot td:nth-child(3){font-size:18px;font-weight:900}
-.mrep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;margin-top:10px}
-.mrep>div{border-radius:16px;padding:18px;background:rgba(255,255,255,.06);border:1px solid rgba(201,162,39,.45)}
-.mrep .per{color:#c9d6e6;font-size:13px;margin:-4px 0 10px}
-.mk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mk>div{background:linear-gradient(150deg,#0b1a33,#003C76);border-radius:12px;padding:10px;font-size:12.5px;color:#dfe5ee}
-.mk b{display:block;font-size:24px;font-weight:900;color:#fff;line-height:1.1}
-.mrep ul{color:#e8eef6;font-size:14.5px;padding-left:1.1em;margin:12px 0 0}.mrep li{margin:5px 0}.mrep li::marker{color:#ED1C24}
-@media(max-width:600px){.mk{grid-template-columns:1fr 1fr}}
-@media print{.ntab table{min-width:0;font-size:11px}.mrep{grid-template-columns:1fr 1fr}}
-
 /* ranking2 */
 .rs-lg{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:28px;padding:16px 22px 22px;border-top:1px solid rgba(0,0,0,.08);background:#fff;border-radius:0 0 18px 18px}.rs-lg span{flex:0 1 150px;height:84px;display:flex;align-items:center;justify-content:center}.rs-lg img{max-width:100%;max-height:100%;object-fit:contain}
 @media (max-width:600px){.rs-lg{flex-wrap:wrap;gap:14px}.rs-lg span{flex:0 1 28%;height:56px}}
@@ -576,7 +560,47 @@ nav a.nav-hn{color:#C9A227!important;font-weight:800}
 .photos img,.proof img,.dg img,#maribor .photos img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;max-height:none!important}
 .ric-hero img{height:auto!important;object-fit:contain!important;max-height:none!important}
 .rs-img img{object-fit:contain!important;background:#0b0b0f}
-/* /nocrop */</style>
+/* /nocrop *//* mobilefix */
+html{overflow-x:hidden}
+@media (max-width:700px){
+ .pw-lr{grid-template-columns:1fr!important;gap:6px!important;justify-items:center}
+ .pw-lr span,.pw-lr span:first-child{grid-column:auto!important;height:86px!important;width:100%;max-width:240px}
+ .pw-lr img{height:64px!important;max-height:64px!important;width:auto!important;max-width:210px!important}
+ .rs-lg{flex-direction:column!important;flex-wrap:nowrap!important;gap:6px!important}
+ .rs-lg span{flex:none!important;width:100%;max-width:220px;height:64px!important}
+ .rs-lg img{height:52px!important;max-height:52px!important;width:auto!important;max-width:190px!important}
+ .chart{overflow-x:visible!important}
+ .chart svg,.chart .chart-svg{min-width:0!important;width:100%!important;height:auto!important}
+ .ntab{overflow-x:visible!important;border:0!important}
+ .ntab table,.ntab tbody,.ntab tr,.ntab td{display:block;min-width:0!important;width:100%!important;font-size:14px!important}
+ .ntab thead{display:none}
+ .ntab tr{border:1px solid rgba(201,162,39,.45);border-radius:12px;margin-bottom:10px;padding:6px 0;box-sizing:border-box}
+ .ntab td{display:flex!important;justify-content:space-between;gap:12px;padding:5px 12px!important;border-top:0!important;box-sizing:border-box}
+ .ntab td::before{content:attr(data-label);color:#C9A227;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;text-align:left}
+ .ntab td:first-child{font-weight:800;font-size:16px!important}
+ .ntab td:first-child::before{display:none}
+ .ntab tr.tot td:nth-child(3){font-size:16px!important}
+ .tl{overflow-x:visible!important}
+ .tl .g{grid-template-columns:1fr!important;min-width:0!important}
+ .tl .m{border-left:0;border-top:1px solid var(--line)}
+}
+/* /mobilefix */
+/* numbers2 */
+.nums .nh{color:#fff;font-size:20px;margin:30px 0 10px}
+.ntab{overflow-x:auto;border-radius:14px;border:1px solid rgba(201,162,39,.45)}
+.ntab table{width:100%;min-width:860px;border-collapse:collapse;font-size:14px;color:#e8eef6}
+.ntab th{background:rgba(0,0,0,.35);color:#C9A227;text-align:left;padding:10px;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.ntab td{padding:9px 10px;border-top:1px solid rgba(255,255,255,.12)}.ntab td:nth-child(n+3):nth-child(-n+10){font-variant-numeric:tabular-nums;font-weight:700}
+.ntab tr.tot td{background:rgba(237,28,36,.18);font-weight:600}.ntab tr.tot td:nth-child(3){font-size:18px;font-weight:900}
+.mrep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;margin-top:10px}
+.mrep>div{border-radius:16px;padding:18px;background:rgba(255,255,255,.06);border:1px solid rgba(201,162,39,.45)}
+.mrep .per{color:#c9d6e6;font-size:13px;margin:-4px 0 10px}
+.mk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mk>div{background:linear-gradient(150deg,#0b1a33,#003C76);border-radius:12px;padding:10px;font-size:12.5px;color:#dfe5ee}
+.mk b{display:block;font-size:24px;font-weight:900;color:#fff;line-height:1.1}
+.mrep ul{color:#e8eef6;font-size:14.5px;padding-left:1.1em;margin:12px 0 0}.mrep li{margin:5px 0}.mrep li::marker{color:#ED1C24}
+@media(max-width:600px){.mk{grid-template-columns:1fr 1fr}}
+@media print{.ntab table{min-width:0;font-size:11px}.mrep{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 
@@ -670,10 +694,8 @@ nav a.nav-hn{color:#C9A227!important;font-weight:800}
   
   
   
+  
   <!-- numbers-extra -->
-  <!-- adapted --><div class="adp adp-y"><svg class="ico" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg><div><div class="adk">Our pride · Adapted Taekwon-Do in 2026</div>
-  <div class="adg"><div><b>51</b><span>inclusion athletes at the Dublin Open<sup>[6]</sup></span></div><div><b>1st</b><span>Adapted Taekwon-Do category in competition format at a European Championships, Maribor<sup>[15][20]</sup></span></div><div><b>2</b><span>athletes in the Adapted Taekwon-Do category at the Málaga Open<sup>[25]</sup></span></div><div><b>14 of 20</b><span>titles at the 3rd ITF Adapted Taekwon-Do World Cup won by Scotland and Ireland<sup>[21]</sup></span></div></div>
-  <p class="src" style="color:inherit;opacity:.8">Adapted and inclusion athletes took part in three of the five ranking events. Shown as groups only. Sarajevo and Poreč list no adapted category on Sportdata.</p></div></div><!-- /adapted -->
   <h3 class="nh">Ranking events 2026: who came</h3>
   <div class="ntab"><table><thead><tr><th>Event</th><th>Date</th><th>Athletes</th><th>Entries</th><th>Nations</th><th>Clubs / teams</th><th>Coaches</th><th>Umpires</th><th>Team officials</th><th>On site, registered</th><th>Source</th></tr></thead><tbody><tr><td>Sarajevo Open</td><td>21 Feb</td><td>253</td><td>439</td><td>9</td><td>28</td><td>36</td><td>29</td><td>2</td><td>320</td><td>[25]</td></tr><tr><td>Dublin Open</td><td>28–29 Mar</td><td>1,282*</td><td>2,449</td><td>13</td><td>76</td><td>81</td><td>115</td><td>0</td><td>1,478</td><td>[25][6]</td></tr><tr><td>European Championships, Maribor</td><td>12–19 Apr</td><td>966</td><td>1,545</td><td>32</td><td>32 ‡</td><td>228</td><td>61</td><td>240</td><td>1,495</td><td>[25]</td></tr><tr><td>Málaga Open</td><td>28 Nov</td><td>265</td><td>550</td><td>10</td><td>35</td><td>67</td><td>26</td><td>5</td><td>363</td><td>[25][27]</td></tr><tr><td>Open European Cup, Poreč</td><td>11–13 Dec</td><td>751 §</td><td>1,373</td><td>26</td><td>67</td><td>168</td><td>60</td><td>24</td><td>1,003</td><td>[25][18]</td></tr>
   <tr class="tot"><td>Total, 5 ranking events</td><td>2026</td><td>3,517</td><td>6,356</td><td>—</td><td>—</td><td>580</td><td>291</td><td>271</td><td>4,659</td><td>[25]</td></tr></tbody></table></div>
