@@ -556,11 +556,7 @@ nav a.nav-hn{color:#C9A227!important;font-weight:800}
 .pp-cap li{break-inside:avoid;margin-bottom:2px}
 @media (max-width:640px){.pp-page{padding:8px}.pp-row{gap:4px;margin-bottom:4px}.pp-cap{columns:1}}
 @media print{.pp-page{page-break-before:always;box-shadow:none}}
-/* /pphotos *//* nocrop */
-.photos img,.proof img,.dg img,#maribor .photos img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;max-height:none!important}
-.ric-hero img{height:auto!important;object-fit:contain!important;max-height:none!important}
-.rs-img img{object-fit:contain!important;background:#0b0b0f}
-/* /nocrop */
+/* /pphotos */
 /* numbers2 */
 .nums .nh{color:#fff;font-size:20px;margin:30px 0 10px}
 .ntab{overflow-x:auto;border-radius:14px;border:1px solid rgba(201,162,39,.45)}
@@ -587,7 +583,17 @@ nav a.nav-hn{color:#C9A227!important;font-weight:800}
 .pa-c b{font-size:17px}
 .pa-c i{font-style:normal;font-size:13px;font-weight:700;color:#fff;background:#ED1C24;border-radius:20px;padding:6px 14px}
 @media (max-width:700px){.pa-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pa-l{height:64px}.pa-l img{max-height:56px}.pa-c i{font-size:11px;padding:5px 10px}}
-/* /parea *//* mobilefix */
+nav[aria-label="Sections"]{display:flex;align-items:center}
+nav[aria-label="Sections"] .scroll{flex:1;min-width:0}
+nav .nav-login{flex:none;display:inline-flex;align-items:center;gap:6px;margin:0 max(2vw,10px) 0 6px;background:#ED1C24;color:#fff;border-radius:20px;padding:8px 14px;opacity:1;text-decoration:none;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+nav .nav-login:hover{background:#c8141b}
+@media (max-width:700px){nav .nav-login{padding:7px 10px;font-size:11px;margin-right:8px}}
+@media print{nav .nav-login{display:none}}
+/* /parea *//* nocrop */
+.photos img,.proof img,.dg img,#maribor .photos img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;max-height:none!important}
+.ric-hero img{height:auto!important;object-fit:contain!important;max-height:none!important}
+.rs-img img{object-fit:contain!important;background:#0b0b0f}
+/* /nocrop *//* mobilefix */
 html{overflow-x:hidden}
 @media (max-width:700px){
  .pw-lr{grid-template-columns:1fr!important;gap:6px!important;justify-items:center}
@@ -626,8 +632,8 @@ html{overflow-x:hidden}
 </header>
 
 <nav aria-label="Sections"><div class="scroll">
-  <a href="#welcome">Welcome</a><a href="#vision">Vision</a><a href="#numbers">The season in numbers</a><a href="#social">Social media</a><a href="#videos">Videos</a><a href="#maribor">Cover story</a><a href="#ranking">Ranking season</a><a href="#honours" class="nav-hn">★ Honours</a><a href="#people">People of 2026</a><a href="#visual">Inside the results</a><a href="#events">All events</a><a href="#newsroom">Newsroom</a><a href="#delivery">Delivered</a><a href="#pphotos">Partner pictures</a><a href="#partners">Partners</a><a href="#itf">From the ITF world</a><a href="#outlook">2027</a><a href="#riccione">Riccione 2027</a><a href="#strategy">Strategy 2027–2029</a><a href="#partner-area">Partner area</a><a href="#sources">Sources</a>
-</div></nav>
+  <a href="#welcome">Welcome</a><a href="#vision">Vision</a><a href="#numbers">The season in numbers</a><a href="#social">Social media</a><a href="#videos">Videos</a><a href="#maribor">Cover story</a><a href="#ranking">Ranking season</a><a href="#honours" class="nav-hn">★ Honours</a><a href="#people">People of 2026</a><a href="#visual">Inside the results</a><a href="#events">All events</a><a href="#newsroom">Newsroom</a><a href="#delivery">Delivered</a><a href="#pphotos">Partner pictures</a><a href="#partners">Partners</a><a href="#itf">From the ITF world</a><a href="#outlook">2027</a><a href="#riccione">Riccione 2027</a><a href="#strategy">Strategy 2027–2029</a><a href="#sources">Sources</a>
+</div><a class="nav-login" href="#partner-area"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z"/></svg><span>Partner login</span></a></nav>
 
 <!-- president -->
 <section id="welcome" class="band pw-w"><div class="wrap">
