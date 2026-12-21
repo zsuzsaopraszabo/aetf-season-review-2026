@@ -30,7 +30,7 @@ small{display:block;color:#8fa0b8;margin-top:26px;font-size:12px}
   <small>All Europe Taekwon-Do Federation · Marketing &amp; Communications Committee</small>
 </div>
 <script>
-const SALT=Uint8Array.from(atob("5072mRwrqEz0lF/bpJIAOw=="),c=>c.charCodeAt(0)), ITER=600000;
+const SALT=Uint8Array.from(atob("1MjbA2Ejfcl27tyr24d1dA=="),c=>c.charCodeAt(0)), ITER=2000000;
 async function key(code){
   const raw=new TextEncoder().encode(code.toUpperCase().replace(/[^A-Z0-9]/g,''));
   const base=await crypto.subtle.importKey('raw',raw,'PBKDF2',false,['deriveKey']);
